@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 170" width="430" height="170" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect x=".5" y=".5" width="429" height="169" rx="12" fill="#ffffff" stroke="#1e3fd8" stroke-opacity="0.25"/>
+  <g transform="translate(22,22)" fill="none" stroke="#1e3fd8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="12" r="5"/><path d="M12 12h10M18 12v4M21 12v3"/></g>
+  <text x="54" y="38" font-size="17" font-weight="600" fill="#0b1a5e">Device keys</text>
+  <text x="22" y="66" font-size="13" fill="#57606a">Made in your security chip. They never leave it.</text>
+  <rect x="22" y="86" width="386" height="30" rx="7" fill="#e8f1fd" fill-opacity="1"/>
+  <text x="34" y="105" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#0b1a5e">studio</text><text x="110" y="105" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#57606a">ecdsa-p256 · Touch ID</text><rect x="22" y="122" width="386" height="30" rx="7" fill="#e8f1fd" fill-opacity="0.6"/>
+  <text x="34" y="141" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#0b1a5e">deploy</text><text x="110" y="141" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#57606a">ed25519 · synced key</text>
+</svg>
