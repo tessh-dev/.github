@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 96" width="880" height="96" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect x=".5" y=".5" width="879" height="95" rx="12" fill="#04061a" stroke="#1e3fd8" stroke-opacity="0.5"/>
+  <text x="110" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#e6edf3">v1.3.2</text><text x="110" y="70" text-anchor="middle" font-size="12" fill="#9aa4b2">server release · 20 Nov 2026</text>
+  <text x="330" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#e6edf3">★ 3</text><text x="330" y="70" text-anchor="middle" font-size="12" fill="#9aa4b2">tessh-server on GitHub</text>
+  <text x="550" y="46" text-anchor="middle" font-size="24" font-weight="700" fill="#e6edf3">Free</text><text x="550" y="70" text-anchor="middle" font-size="12" fill="#9aa4b2">sync included</text>
+  <text x="770" y="46" text-anchor="middle" font-size="18" font-weight="700" fill="#7cc4ff">Mac · Win · iPhone</text><text x="770" y="70" text-anchor="middle" font-size="12" fill="#9aa4b2">Android in testing</text>
+  <path d="M220 24v48M440 24v48M660 24v48" stroke="#30363d"/>
+</svg>

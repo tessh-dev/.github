@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 170" width="430" height="170" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect x=".5" y=".5" width="429" height="169" rx="12" fill="#04061a" stroke="#1e3fd8" stroke-opacity="0.5"/>
+  <g transform="translate(22,22)" fill="none" stroke="#7cc4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 2l9 5v10l-9 5-9-5V7z M2 7l9 5 9-5 M11 12v10"/></g>
+  <text x="54" y="38" font-size="17" font-weight="600" fill="#e6edf3">Host it yourself</text>
+  <text x="22" y="66" font-size="13" fill="#9aa4b2">One Docker container, one SQLite file, an owner panel.</text>
+  <rect x="22" y="92" width="386" height="54" rx="8" fill="#0a0a0a" stroke="#30363d"/>
+  <text x="36" y="124" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#e6edf3"><tspan fill="#2f8fe0">$</tspan> docker compose up -d</text>
+</svg>
